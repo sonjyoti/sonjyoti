@@ -127,6 +127,30 @@ and examination results.
 
 ---
 
+
+---
+
+## 📊 Behind the commits
+
+<div align="center">
+
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonjyoti&theme=tokyonight" alt="GitHub contribution activity" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sonjyoti&theme=tokyonight" alt="Languages by repository" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sonjyoti&theme=tokyonight" alt="Languages by commits" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sonjyoti&theme=tokyonight" alt="GitHub statistics" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sonjyoti&theme=tokyonight&utcOffset=5.5" alt="Coding activity by time" />
+
+</div>
+
+<div align="center">
+
+<sub>Every commit is a little progress.</sub>
+
+</div>
+
+
 ## 🌱 Currently exploring
 
 ![System Design](https://img.shields.io/badge/System_Design-8B5CF6?style=for-the-badge)
